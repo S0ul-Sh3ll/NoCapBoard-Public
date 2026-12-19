@@ -14,6 +14,8 @@ No Cap Board is a project planner for group projects, hackathons, exams, fests a
 ![Price](https://img.shields.io/badge/price-free-22834a)
 ![Made with Jetpack Compose](https://img.shields.io/badge/made_with-Jetpack_Compose-4285f4?logo=jetpackcompose&logoColor=white)
 
+<a href="https://play.google.com/store/apps/details?id=com.s0ulsh3ll.nocapboard"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a>
+
 <img src="docs/screenshots/board.png" width="23%" alt="A project board with To do and Doing columns">&nbsp;
 <img src="docs/screenshots/home.png" width="23%" alt="Projects and the Inbox">&nbsp;
 <img src="docs/screenshots/lockin.png" width="23%" alt="Lock in: today's tasks across projects">&nbsp;
